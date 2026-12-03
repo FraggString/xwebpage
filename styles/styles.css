@@ -25,6 +25,14 @@ body {
 }
 
 /* ==================== NAVIGATION ==================== */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 6%;
+  background: #fff7fb;
+  position: relative;
+}
 
 .topbar nav {
   display: flex;
@@ -39,6 +47,7 @@ body {
   color: #6d2948;
   padding: 10px 17px;
   border-radius: 24px;
+  transition: 0.2s ease;
 }
 
 .topbar nav a:hover,
@@ -47,6 +56,46 @@ body {
   color: #fff;
 }
 
+@media (max-width: 768px) {
+  .topbar nav {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .mobile-links {
+    position: absolute;
+    right: 6%;
+    top: 75px;
+    background: #fff0f6;
+    border: 1px solid #f4c6d9;
+    border-radius: 14px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    box-shadow: 0 8px 20px #7e315122;
+    z-index: 10;
+  }
+
+  .mobile-links a {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 12px;
+  }
+
+  .mobile-links a:hover {
+    background: var(--hot);
+    color: #fff;
+  }
+}
+
+/* Mobile Menu Setup */
 .mobile-menu {
   display: none;
 }
@@ -54,6 +103,8 @@ body {
 .mobile-menu summary {
   list-style: none;
   cursor: pointer;
+  font-size: 24px;
+  color: var(--dark);
 }
 
 .mobile-menu summary::-webkit-details-marker {
@@ -295,7 +346,7 @@ body {
 }
 
 .product-card {
-  border: 10px;
+  border-radius: 10px;
   overflow: hidden;
   background: #f9dce9;
   border: 1px solid #f4c6d9;
@@ -329,6 +380,5 @@ body {
 /* ==================== SERVICES SECTION ==================== */
 
 /* ==================== FOOTER SECTION ==================== */
-
 
 /* ==================== RESPONSIVE DESIGN - TABLET (768px and below) ==================== */
