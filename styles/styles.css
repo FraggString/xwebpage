@@ -68,8 +68,7 @@ body {
   border-radius: 50%;
 }
 
-.brand,
-.footer-brand {
+.brand {
   display: flex;
   align-items: center;
   gap: 9px;
@@ -327,49 +326,9 @@ body {
   font-size: 12px;
   color: #d83d80;
 }
-
-/* ==================== CONTACT SECTION ==================== */
-
-/*pink wave
-.pink-wave {
-    height: 24px;
-    background: linear-gradient(
-        175deg,
-        #fff7fb 0 30%,
-        #f6a3c6 32%,
-        #ef4c94 100%
-    );
-    margin-top: -1px;
-}*/
+/* ==================== SERVICES SECTION ==================== */
 
 /* ==================== FOOTER SECTION ==================== */
 
-.footer-brand {
-  min-width: 45%;
-}
-
-.footer-brand b {
-  font-size: 19px;
-}
-
-footer {
-  flex-wrap: wrap;
-  gap: 13px;
-}
-
-.footer-social,
-.footer-contact {
-  min-width: 42%;
-}
-
-.footer-actions {
-  width: 100%;
-  justify-content: center;
-}
-
-.footer-actions a {
-  flex: 1;
-  text-align: center;
-}
 
 /* ==================== RESPONSIVE DESIGN - TABLET (768px and below) ==================== */
