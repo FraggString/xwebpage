@@ -24,14 +24,22 @@ body {
   padding: 22px 0;
 }
 
+section {
+  scroll-margin-top: 85px;
+}
+
 /* ==================== NAVIGATION ==================== */
+
 .topbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 12px 6%;
   background: #fff7fb;
-  position: relative;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px #7e315115;
 }
 
 .topbar nav {
@@ -146,6 +154,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.04em;
 }
+
 /* PAGE WRAPPER */
 .page-wrap {
   width: min(1120px, 96%);
