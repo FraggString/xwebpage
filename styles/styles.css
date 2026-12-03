@@ -389,5 +389,101 @@ section {
 /* ==================== SERVICES SECTION ==================== */
 
 /* ==================== FOOTER SECTION ==================== */
+footer#contact {
+  background: var(--soft);
+  border-top: 1px solid #f4c6d9;
+  padding: 18px 4%;
+  color: var(--dark);
+}
+
+.contact-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.contact-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 18px;
+  border-right: 1.5px solid #d99ab5; /* Creates the | divider */
+}
+
+/* Removes the divider after the last column */
+.contact-col:last-child {
+  border-right: none;
+}
+
+.business-brand {
+  font:
+    20px "Pacifico",
+    cursive;
+  color: var(--hot);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.contact-col a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--dark);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.contact-col a:hover {
+  color: var(--hot);
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.social-links a {
+  font-size: 16px;
+}
+
+.delivery-pickup {
+  gap: 8px;
+}
+
+.box-contact {
+  background: #fff7fb;
+  border: 1px solid #f4c6d9;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+.box-contact:hover {
+  background: var(--hot);
+  color: #fff !important;
+}
+
+/* ==================== RESPONSIVE DESIGN - TABLET (768px and below) ==================== */
+@media (max-width: 768px) {
+  .contact-content {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .contact-col {
+    border-right: none;
+    border-bottom: 1px solid #f4c6d9;
+    padding: 8px 0;
+    width: 100%;
+  }
+
+  .contact-col:last-child {
+    border-bottom: none;
+  }
+}
 
 /* ==================== RESPONSIVE DESIGN - TABLET (768px and below) ==================== */
