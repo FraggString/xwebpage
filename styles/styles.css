@@ -240,8 +240,9 @@ section {
 /* ==================== 4. ABOUT ==================== */
 .about {
   position: relative;
-  height: 145px;
-  padding: 9px 12px 12px;
+  min-height: 145px;
+  height: auto;
+  padding: 16px 12px;
   background: linear-gradient(105deg, #fff1f7, #ffe3ef 55%, #fff3f8);
   text-align: center;
 }
