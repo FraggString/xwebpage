@@ -421,7 +421,6 @@ section {
   font-size: 13px;
 }
 
-
 /* ==================== LOCATION DISCOVERY ==================== */
 .location-section {
   padding: 24px 6%;
@@ -445,12 +444,16 @@ section {
 
 .location-heading h2 {
   color: #a83a6d;
-  font: 24px "Pacifico", cursive;
+  font:
+    24px "Pacifico",
+    cursive;
 }
 
 .location-heading h2 span {
   color: #e84c91;
-  font: 24px Georgia, serif;
+  font:
+    24px Georgia,
+    serif;
 }
 
 .location-description {
@@ -466,6 +469,13 @@ section {
   border: 1px solid var(--border);
   border-radius: 12px;
   box-shadow: 0 3px 9px #8f3c5b13;
+  transition: 0.3 ease-in-out;
+}
+
+.map-container:hover {
+  position: relative;
+  z-index: 1;
+  transform: scale(1.07);
 }
 
 .map-container iframe {
@@ -496,7 +506,6 @@ section {
     height: 280px;
   }
 }
-
 
 /* ==================== 7. FOOTER & CONTACT ==================== */
 footer#contact {
