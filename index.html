@@ -272,27 +272,27 @@
     });
   </script>
 
-<script>
-  const revealElements = document.querySelectorAll(
-    "main > section, .product-card, .special-card"
-  );
+  <script>
+    const revealElements = document.querySelectorAll(
+      "main > section, .product-card, .special-card"
+    );
 
-  const revealObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        entry.target.classList.toggle("is-visible", entry.isIntersecting);
-      });
-    },
-    {
-      threshold: 0.15,
-    }
-  );
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          entry.target.classList.toggle("is-visible", entry.isIntersecting);
+        });
+      },
+      {
+        threshold: 0.15,
+      }
+    );
 
-  revealElements.forEach((element) => {
-    element.classList.add("reveal");
-    revealObserver.observe(element);
-  });
-</script>
+    revealElements.forEach((element) => {
+      element.classList.add("reveal");
+      revealObserver.observe(element);
+    });
+  </script>
 
 </body>
 
