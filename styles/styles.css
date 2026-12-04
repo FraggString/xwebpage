@@ -31,6 +31,21 @@ section {
 }
 
 /* ==================== 2. HEADER & NAVIGATION ==================== */
+
+@media (max-width: 768px) {
+  .topbar nav {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .topbar .mobile-links {
+    display: flex;
+  }
+}
+
 .topbar {
   position: sticky;
   top: 0;
@@ -97,6 +112,7 @@ section {
 }
 
 /* Mobile menu is hidden on larger screens */
+
 .mobile-menu {
   display: none;
 }
