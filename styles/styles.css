@@ -58,6 +58,12 @@ section {
   box-shadow: 0 4px 12px #7e315115;
 }
 
+.topbar a:focus-visible,
+.mobile-menu summary:focus-visible {
+  outline: 3px solid var(--hot);
+  outline-offset: 3px;
+}
+
 .brand {
   display: flex;
   align-items: center;

@@ -253,6 +253,24 @@
       </div>
     </div>
   </footer>
+  <script>
+  const mobileMenu = document.querySelector(".mobile-menu");
+  const mobileMenuSummary = mobileMenu.querySelector("summary");
+
+  mobileMenu.querySelectorAll(".mobile-links a").forEach((link) => {
+    link.addEventListener("click", () => {
+      mobileMenu.open = false;
+    });
+  });
+
+  mobileMenu.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && mobileMenu.open) {
+      mobileMenu.open = false;
+      mobileMenuSummary.focus();
+    }
+  });
+</script>
+
 </body>
 
 </html>
