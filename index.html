@@ -1,236 +1,223 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kyryll's Sweet &amp; Treats</title>
 
-    <link rel="icon" href="Icon.jpg" type="image/jpeg" />
-    <link rel="stylesheet" href="styles/styles.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kyryll's Sweet &amp; Treats</title>
 
-  <body>
-    <header class="topbar">
-      <a class="brand" href="#home">
-        <div class="logo">
-          <img src="Icon.jpg" alt="Kyryll's Sweet &amp; Treats logo" />
-        </div>
-        <div class="brand-description">
-          <b>Kyryll's</b>
-          <small>SWEET &amp; TREATS</small>
-        </div>
-      </a>
+  <link rel="icon" href="Icon.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="styles/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
 
-      <nav aria-label="Main navigation">
-        <a href="#home" class="selected">Home</a>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">
+      <div class="logo">
+        <img src="Icon.jpg" alt="Kyryll's Sweet &amp; Treats logo" />
+      </div>
+      <div class="brand-description">
+        <b>Kyryll's</b>
+        <small>SWEET &amp; TREATS</small>
+      </div>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="#home" class="selected">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <details class="mobile-menu">
+      <summary aria-label="Open navigation menu">☰</summary>
+      <nav class="mobile-links" aria-label="Mobile navigation">
+        <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#products">Products</a>
         <a href="#services">Services</a>
         <a href="#contact">Contact</a>
       </nav>
+    </details>
+  </header>
 
-      <details class="mobile-menu">
-        <summary aria-label="Open navigation menu">☰</summary>
-        <nav class="mobile-links" aria-label="Mobile navigation">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#products">Products</a>
-          <a href="#services">Services</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </details>
-    </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-pink" aria-hidden="true"></div>
 
-    <main>
-      <section class="hero" id="home">
-        <div class="hero-photo" aria-hidden="true"></div>
-        <div class="hero-pink" aria-hidden="true"></div>
-
-        <div class="hero-copy">
-          <h1>
-            Welcome to<br />
-            <span>Kyryll's Sweet &amp; Treats</span>
-          </h1>
-          <p>Baked with love</p>
-          <a class="pill-button" href="#products">
-            Explore Our Menu <b aria-hidden="true">→</b>
-          </a>
-        </div>
-      </section>
-
-      <section class="about" id="about">
-        <div class="mini-heading">
-          <i aria-hidden="true"></i>
-          <span>About Us</span>
-          <i aria-hidden="true"></i>
-        </div>
-
-        <h2>More Than Just Donuts <span aria-hidden="true">♡</span></h2>
-        <p>
-          At Kyryll's Sweet &amp; Treats, we believe our sweets bring sweetness
-          to every occasion. We offer colorful, delicious treats and a warm
-          space to relax and enjoy.
-        </p>
-
-        <a href="#services" class="learn-button">
-          Learn More <b aria-hidden="true">→</b>
+      <div class="hero-copy">
+        <h1>
+          Welcome to<br />
+          <span>Kyryll's Sweet &amp; Treats</span>
+        </h1>
+        <p>Baked with love</p>
+        <a class="pill-button" href="#products">
+          Explore Our Menu <b aria-hidden="true">→</b>
         </a>
-      </section>
+      </div>
+    </section>
 
-      <section class="products" id="products">
-        <div class="products-heading">
-          <i aria-hidden="true"></i>
-          <h2>Our Products <span aria-hidden="true">♡</span></h2>
-          <i aria-hidden="true"></i>
-        </div>
+    <section class="about" id="about">
+      <div class="mini-heading">
+        <i aria-hidden="true"></i>
+        <span>About Us</span>
+        <i aria-hidden="true"></i>
+      </div>
 
-        <div class="product-row">
-          <article class="product-card">
-            <img src="assets/choco-donut.jpg" alt="Chocolate mini donut" />
-            <div class="product-caption">
-              <h3>Choco Mini Donut</h3>
-              <strong>₱5.00</strong>
-            </div>
-          </article>
+      <h2>More Than Just Donuts <span aria-hidden="true">♡</span></h2>
+      <p>
+        At Kyryll's Sweet &amp; Treats, we believe our sweets bring sweetness
+        to every occasion. We offer colorful, delicious treats and a warm
+        space to relax and enjoy.
+      </p>
 
-          <article class="product-card">
-            <img
-              src="assets/white-choco-donut.jpg"
-              alt="White chocolate mini donut"
-            />
-            <div class="product-caption">
-              <h3>White Choco Mini Donut</h3>
-              <strong>₱5.00</strong>
-            </div>
-          </article>
+      <a href="#services" class="learn-button">
+        Learn More <b aria-hidden="true">→</b>
+      </a>
+    </section>
 
-          <article class="product-card">
-            <img src="assets/blueberry-donut.jpg" alt="Blueberry mini donut" />
-            <div class="product-caption">
-              <h3>Blueberry Mini Donut</h3>
-              <strong>₱5.00</strong>
-            </div>
-          </article>
+    <section class="products" id="products">
+      <div class="products-heading">
+        <i aria-hidden="true"></i>
+        <h2>Our Products <span aria-hidden="true">♡</span></h2>
+        <i aria-hidden="true"></i>
+      </div>
 
-          <article class="product-card">
-            <img
-              src="assets/strawberry-donut.jpg"
-              alt="Strawberry mini donut"
-            />
-            <div class="product-caption">
-              <h3>Strawberry Mini Donut</h3>
-              <strong>₱5.00</strong>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="services" id="services">
-        <div class="services-heading">
-          <i aria-hidden="true"></i>
-          <h2>Holiday Specials <span aria-hidden="true">♡</span></h2>
-          <i aria-hidden="true"></i>
-        </div>
-
-        <div class="specials-grid">
-          <article class="special-card">
-            <img src="assets/mothers-day.jpg" alt="Mother's Day treats" />
-            <div class="special-caption">
-              <h3>Mother's Day</h3>
-              <p>Sweet treats to celebrate Mom.</p>
-            </div>
-          </article>
-
-          <article class="special-card">
-            <img
-              src="assets/graduation.jpg"
-              alt="Graduation celebration treats"
-            />
-            <div class="special-caption">
-              <h3>Graduation Specials</h3>
-              <p>Celebrate every big achievement.</p>
-            </div>
-          </article>
-
-          <article class="special-card">
-            <img src="assets/teachers-month.jpg" alt="Treats for teachers" />
-            <div class="special-caption">
-              <h3>Teachers' Month</h3>
-              <p>A little sweetness for amazing teachers.</p>
-            </div>
-          </article>
-
-          <article class="special-card">
-            <img src="assets/easter-donuts.jpg" alt="Easter-themed donuts" />
-            <div class="special-caption">
-              <h3>Easter Donuts</h3>
-              <p>Colorful donuts for Easter celebrations.</p>
-            </div>
-          </article>
-
-          <article class="special-card">
-            <img src="assets/halloween.jpg" alt="Halloween-themed treats" />
-            <div class="special-caption">
-              <h3>Halloween Specials</h3>
-              <p>Festive treats for Halloween.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <footer id="contact">
-      <div class="contact-content">
-        <div class="contact-col">
-          <a class="business-brand" href="#home">
-            Kyryll's Sweet &amp; Treats
-          </a>
-        </div>
-
-        <div class="contact-col">
-          <div class="social-links">
-            <!-- Replace # with your actual social media profile links. -->
-            <a href="#" aria-label="Facebook">
-              <i class="fab fa-facebook" aria-hidden="true"></i>
-            </a>
-            <a href="#" aria-label="Twitter">
-              <i class="fab fa-twitter" aria-hidden="true"></i>
-            </a>
-            <a href="#" aria-label="TikTok">
-              <i class="fab fa-tiktok" aria-hidden="true"></i>
-            </a>
+      <div class="product-row">
+        <article class="product-card">
+          <img src="assets/Dark chocolate.jpeg" alt="Chocolate mini donut" />
+          <div class="product-caption">
+            <h3>Choco Mini Donut</h3>
+            <strong>₱10.00</strong>
           </div>
-        </div>
+        </article>
 
-        <div class="contact-col">
-          <a href="mailto:julietohondrada18@gmail.com">
-            <i class="fas fa-envelope" aria-hidden="true"></i>
-            <span>julietohondrada18@gmail.com</span>
-          </a>
-        </div>
+        <article class="product-card">
+          <img src="assets/White chocolate.jpeg" alt="White chocolate mini donut" />
+          <div class="product-caption">
+            <h3>White Choco Mini Donut</h3>
+            <strong>₱10.00</strong>
+          </div>
+        </article>
 
-        <div class="contact-col">
-          <!-- Replace # with your location link. -->
-          <a href="#">
-            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-            <span>Location</span>
-          </a>
-        </div>
+        <article class="product-card">
+          <img src="assets/Blueberry_ milk.jpeg" alt="Blueberry mini donut" />
+          <div class="product-caption">
+            <h3>Blueberry Mini Donut</h3>
+            <strong>₱10.00</strong>
+          </div>
+        </article>
 
-        <div class="contact-col delivery-pickup">
-          <!-- Replace # with your delivery and pickup information links. -->
-          <a href="#" class="box-contact" aria-label="Delivery information">
-            <i class="fas fa-truck" aria-hidden="true"></i>
+        <article class="product-card">
+          <img src="assets/Strawberry.jpeg" alt="Strawberry mini donut" />
+          <div class="product-caption">
+            <h3>Strawberry Mini Donut</h3>
+            <strong>₱10.00</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="services-heading">
+        <i aria-hidden="true"></i>
+        <h2>Holiday Specials <span aria-hidden="true">♡</span></h2>
+        <i aria-hidden="true"></i>
+      </div>
+
+      <div class="specials-grid">
+        <article class="special-card">
+          <img src="assets/Mothers_day.jpeg" alt="Mother's Day treats" />
+          <div class="special-caption">
+            <h3>Mother's Day</h3>
+            <p>Sweet treats to celebrate Mom.</p>
+          </div>
+        </article>
+
+        <article class="special-card">
+          <img src="assets/Graduation specials.jpeg" alt="Graduation celebration treats" />
+          <div class="special-caption">
+            <h3>Graduation Specials</h3>
+            <p>Celebrate every big achievement.</p>
+          </div>
+        </article>
+
+        <article class="special-card">
+          <img src="assets/Teachers_Month special.jpeg" alt="Treats for teachers" />
+          <div class="special-caption">
+            <h3>Teachers' Month</h3>
+            <p>A little sweetness for amazing teachers.</p>
+          </div>
+        </article>
+
+        <article class="special-card">
+          <img src="assets/Easter&donut_special.jpeg" alt="Easter-themed donuts" />
+          <div class="special-caption">
+            <h3>Easter Donuts</h3>
+            <p>Colorful donuts for Easter celebrations.</p>
+          </div>
+        </article>
+
+        <article class="special-card">
+          <img src="assets/Halloween special.jpeg" alt="Halloween-themed treats" />
+          <div class="special-caption">
+            <h3>Halloween Specials</h3>
+            <p>Festive treats for Halloween.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="contact-content">
+      <div class="contact-col">
+        <a class="business-brand" href="#home">
+          Kyryll's Sweet &amp; Treats
+        </a>
+      </div>
+
+      <div class="contact-col">
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">
+            <i class="fab fa-facebook" aria-hidden="true"></i>
           </a>
-          <a href="#" class="box-contact" aria-label="Pickup information">
-            <i class="fas fa-bag-shopping" aria-hidden="true"></i>
+          <a href="#" aria-label="Twitter">
+            <i class="fab fa-twitter" aria-hidden="true"></i>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <i class="fab fa-tiktok" aria-hidden="true"></i>
           </a>
         </div>
       </div>
-    </footer>
-  </body>
+
+      <div class="contact-col">
+        <a href="mailto:julietohondrada18@gmail.com">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+          <span>julietohondrada18@gmail.com</span>
+        </a>
+      </div>
+
+      <div class="contact-col">
+        <a href="#">
+          <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+          <span>Location</span>
+        </a>
+      </div>
+
+      <div class="contact-col delivery-pickup">
+        <a href="#" class="box-contact" aria-label="Delivery information">
+          <i class="fas fa-truck" aria-hidden="true"></i>
+        </a>
+        <a href="#" class="box-contact" aria-label="Pickup information">
+          <i class="fas fa-bag-shopping" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+
 </html>
