@@ -372,8 +372,7 @@ section {
 }
 
 .product-caption strong {
-  color: #d83d80;
-  font-size: 12px;
+  display: none;
 }
 
 /* ==================== 6. SERVICES / HOLIDAY SPECIALS ==================== */
