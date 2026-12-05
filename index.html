@@ -95,7 +95,6 @@
             <h3>Choco Mini Donut</h3>
             <strong>₱10/pc</strong>
             <button class="card-details" type="button">View details</button>
-
           </div>
         </article>
 
@@ -104,6 +103,8 @@
           <div class="product-caption">
             <h3>White Choco Mini Donut</h3>
             <strong>₱10/pc</strong>
+            <button class="card-details" type="button">View details</button>
+
           </div>
         </article>
 
@@ -112,6 +113,7 @@
           <div class="product-caption">
             <h3>Blueberry Mini Donut</h3>
             <strong>₱10/pc</strong>
+            <button class="card-details" type="button">View details</button>
           </div>
         </article>
 
@@ -120,6 +122,7 @@
           <div class="product-caption">
             <h3>Strawberry Mini Donut</h3>
             <strong>₱10/pc</strong>
+            <button class="card-details" type="button">View details</button>
           </div>
         </article>
       </div>
@@ -138,6 +141,7 @@
           <div class="special-caption">
             <h3>Mother's Day</h3>
             <p>Sweet treats to celebrate Mom.</p>
+            <button class="card-details" type="button">View details</button>
           </div>
         </article>
 
@@ -146,6 +150,7 @@
           <div class="special-caption">
             <h3>Graduation Specials</h3>
             <p>Celebrate every big achievement.</p>
+            <button class="card-details" type="button">View details</button>
           </div>
         </article>
 
@@ -154,6 +159,7 @@
           <div class="special-caption">
             <h3>Teachers' Month</h3>
             <p>A little sweetness for amazing teachers.</p>
+            <button class="card-details" type="button">View details</button>
           </div>
         </article>
 
@@ -162,6 +168,7 @@
           <div class="special-caption">
             <h3>Easter Donuts</h3>
             <p>Colorful donuts for Easter celebrations.</p>
+            <button class="card-details" type="button">View details</button>
           </div>
         </article>
 
@@ -170,6 +177,7 @@
           <div class="special-caption">
             <h3>Halloween Specials</h3>
             <p>Festive treats for Halloween.</p>
+            <button class="card-details" type="button">View details</button>
           </div>
         </article>
 
@@ -178,6 +186,7 @@
           <div class="special-caption">
             <h3>Christmas Specials</h3>
             <p>Merry Christmas for your Family to Celebrate!</p>
+            <button class="card-details" type="button">View details</button>
           </div>
         </article>
       </div>
@@ -259,6 +268,16 @@
     </div>
   </footer>
 
+  <dialog class="card-modal" id="card-modal" aria-labelledby="modal-title">
+    <button class="modal-close" type="button" aria-label="Close dialog">
+      &times;
+    </button>
+
+    <img class="modal-image" src="" alt="" />
+    <h2 class="modal-title" id="modal-title"></h2>
+    <p class="modal-info"></p>
+  </dialog>
+
   <script>
     const mobileMenu = document.querySelector(".mobile-menu");
     const mobileMenuSummary = mobileMenu.querySelector("summary");
@@ -298,51 +317,42 @@
       revealObserver.observe(element);
     });
   </script>
+
   <script>
-  const cardModal = document.querySelector("#card-modal");
-  const modalImage = cardModal.querySelector(".modal-image");
-  const modalTitle = cardModal.querySelector(".modal-title");
-  const modalInfo = cardModal.querySelector(".modal-info");
+    const cardModal = document.querySelector("#card-modal");
+    const modalImage = cardModal.querySelector(".modal-image");
+    const modalTitle = cardModal.querySelector(".modal-title");
+    const modalInfo = cardModal.querySelector(".modal-info");
 
-  document.addEventListener("click", (event) => {
-    const detailsButton = event.target.closest(".card-details");
+    document.addEventListener("click", (event) => {
+      const detailsButton = event.target.closest(".card-details");
 
-    if (detailsButton) {
-      const card = detailsButton.closest(".product-card, .special-card");
-      const image = card.querySelector("img");
-      const title = card.querySelector("h3");
-      const detail = card.querySelector("strong, p");
+      if (detailsButton) {
+        const card = detailsButton.closest(".product-card, .special-card");
+        const image = card.querySelector("img");
+        const title = card.querySelector("h3");
+        const detail = card.querySelector("strong, p");
 
-      modalImage.src = image.src;
-      modalImage.alt = image.alt;
-      modalTitle.textContent = title.textContent;
-      modalInfo.textContent = detail?.textContent ?? "";
+        modalImage.src = image.src;
+        modalImage.alt = image.alt;
+        modalTitle.textContent = title.textContent;
+        modalInfo.textContent = detail?.textContent ?? "";
 
-      cardModal.showModal();
-    }
+        cardModal.showModal();
+      }
 
-    if (event.target.closest(".modal-close")) {
-      cardModal.close();
-    }
-  });
+      if (event.target.closest(".modal-close")) {
+        cardModal.close();
+      }
+    });
 
-  cardModal.addEventListener("click", (event) => {
-    if (event.target === cardModal) {
-      cardModal.close();
-    }
-  });
-</script>
+    cardModal.addEventListener("click", (event) => {
+      if (event.target === cardModal) {
+        cardModal.close();
+      }
+    });
 
-  <dialog class="card-modal" id="card-modal" aria-labelledby="modal-title">
-  <button class="modal-close" type="button" aria-label="Close dialog">
-    &times;
-  </button>
-
-  <img class="modal-image" src="" alt="" />
-  <h2 class="modal-title" id="modal-title"></h2>
-  <p class="modal-info"></p>
-</dialog>
-
+  </script>
 
 </body>
 
