@@ -309,8 +309,6 @@ section {
   text-decoration: none;
 }
 
-
-
 .card-details {
   margin-top: 8px;
   padding: 6px 12px;
@@ -628,7 +626,7 @@ footer#contact {
   font-size: 16px;
 }
 
-.delivery-pickup {
+/*.delivery-pickup {
   gap: 8px;
 }
 
@@ -643,7 +641,7 @@ footer#contact {
 .box-contact:hover {
   background: var(--hot);
   color: #fff !important;
-}
+}*/
 
 /* ==================== 8. RESPONSIVE LAYOUT ==================== */
 @media (max-width: 768px) {
